@@ -70,6 +70,7 @@ jobs:
               "LOGLEVEL": "DEBUG",
               "SECRET_KEY": "RAGAgent",
               "DB_HOST": "127.0.0.1",
+              "DB_PORT": 5432,
               "DB_DATABASE": "Langchain",
               "DB_MAX_CONNECTIONS": 10,
               "EMBEDDING_MODEL": "embeddinggemma",

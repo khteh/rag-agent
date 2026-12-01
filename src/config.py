@@ -28,8 +28,8 @@ class Config:
     TESTING = False
     LOGLEVEL = config['LOGLEVEL']
     SECRET_KEY = config["SECRET_KEY"] or "you-will-never-guess"
-    SQLALCHEMY_DATABASE_URI = f"postgresql+psycopg://{os.environ.get('DB_USERNAME')}:{parse.quote(os.environ.get('DB_PASSWORD'))}@{config['DB_HOST']}/{config['DB_DATABASE']}"
-    POSTGRESQL_DATABASE_URI = f"postgresql://{os.environ.get('DB_USERNAME')}:{parse.quote(os.environ.get('DB_PASSWORD'))}@{config['DB_HOST']}/{config['DB_DATABASE']}"
+    SQLALCHEMY_DATABASE_URI = f"postgresql+psycopg://{os.environ.get('DB_USERNAME')}:{parse.quote(os.environ.get('DB_PASSWORD'))}@{config['DB_HOST']}:{config['DB_PORT']}/{config['DB_DATABASE']}"
+    POSTGRESQL_DATABASE_URI = f"postgresql://{os.environ.get('DB_USERNAME')}:{parse.quote(os.environ.get('DB_PASSWORD'))}@{config['DB_HOST']}:{config['DB_PORT']}/{config['DB_DATABASE']}"
     DB_MAX_CONNECTIONS = config["DB_MAX_CONNECTIONS"]
     JWT_SECRET_KEY = config["JWT_SECRET_KEY"] if "JWT_SECRET_KEY" in config and len(config["JWT_SECRET_KEY"]) >= 64 else secrets.token_hex(64)
     credential = os.environ.get('NEO4J_AUTH').split('/')
