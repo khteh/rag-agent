@@ -40,11 +40,10 @@ dependencies = [
     "marshmallow",
     "marshmallow-sqlalchemy",
     "langmem",
-    "nest-asyncio2>=1.7.2",
-    "graphdatascience[networkx,ogb,rust-ext]>=1.22",
-    "langchain-tavily>=0.2.18",
-    "langchain-aws>=1.9.0",
-    "langchain-fireworks>=1.7.1",
+    "graphdatascience[networkx,ogb,rust-ext]",
+    "langchain-tavily",
+    "langchain-aws",
+    "langchain-fireworks",
 ]
 
 [dependency-groups]

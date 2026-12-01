@@ -2964,15 +2964,6 @@ wheels = [
 ]
 
 [[package]]
-name = "nest-asyncio2"
-version = "1.7.4"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/32/2c/70e3b6bb2189cfd260280b7e1042bd622949a258663f95e887fada4ac1e6/nest_asyncio2-1.7.4.tar.gz", hash = "sha256:995b1409d926ec55e0876ea39a69bffdd8852cf1db3652c177e8c8ffdbcaf3cc", size = 16891, upload-time = "2026-10-07T22:31:50.507Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/09/ed/559d2915dce85794bc0c36064043da170da50cd98746dcbddd85d5932017/nest_asyncio2-1.7.4-py3-none-any.whl", hash = "sha256:86e77b52c3d1496b294af3c944b44213b9b82a12a5ee590c0acc4ca4692ef6c7", size = 8543, upload-time = "2026-10-07T22:31:49.245Z" },
-]
-
-[[package]]
 name = "networkx"
 version = "3.7"
 source = { registry = "https://pypi.org/simple" }
@@ -4293,7 +4284,6 @@ dependencies = [
     { name = "marshmallow-sqlalchemy" },
     { name = "mlflow" },
     { name = "neo4j" },
-    { name = "nest-asyncio2" },
     { name = "pillow" },
     { name = "psycopg", extra = ["binary", "pool"] },
     { name = "pydantic", extra = ["email"] },
@@ -4329,18 +4319,18 @@ requires-dist = [
     { name = "deepagents" },
     { name = "google-api-core" },
     { name = "google-genai" },
-    { name = "graphdatascience", extras = ["networkx", "ogb", "rust-ext"], specifier = ">=1.22" },
+    { name = "graphdatascience", extras = ["networkx", "ogb", "rust-ext"] },
     { name = "grpcio-status" },
     { name = "hypercorn", extras = ["h3", "trio"] },
     { name = "jsonpickle" },
-    { name = "langchain-aws", specifier = ">=1.9.0" },
+    { name = "langchain-aws" },
     { name = "langchain-core" },
-    { name = "langchain-fireworks", specifier = ">=1.7.1" },
+    { name = "langchain-fireworks" },
     { name = "langchain-google-genai" },
     { name = "langchain-neo4j" },
     { name = "langchain-ollama" },
     { name = "langchain-postgres" },
-    { name = "langchain-tavily", specifier = ">=0.2.18" },
+    { name = "langchain-tavily" },
     { name = "langchain-text-splitters" },
     { name = "langgraph" },
     { name = "langgraph-checkpoint-postgres" },
@@ -4349,7 +4339,6 @@ requires-dist = [
     { name = "marshmallow-sqlalchemy" },
     { name = "mlflow" },
     { name = "neo4j" },
-    { name = "nest-asyncio2", specifier = ">=1.7.2" },
     { name = "pillow" },
     { name = "psycopg", extras = ["binary", "pool"] },
     { name = "pydantic", extras = ["email"] },
